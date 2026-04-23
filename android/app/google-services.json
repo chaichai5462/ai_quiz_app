@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "862799765568",
+    "project_id": "ai-quiz-app-a7771",
+    "storage_bucket": "ai-quiz-app-a7771.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862799765568:android:b5aa46dc3c80ab8842ffa5",
+        "android_client_info": {
+          "package_name": "com.example.ai_quiz_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-yQa8On7dDt5fNZFdfbBqJTnNUuXTxIs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
